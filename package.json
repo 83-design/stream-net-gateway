@@ -1,0 +1,15 @@
+{
+  "name": "stream-net-gateway",
+  "version": "1.0.0",
+  "description": "High-throughput WebSocket to TCP stream gateway for distributed compute nodes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
